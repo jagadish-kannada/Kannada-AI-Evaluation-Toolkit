@@ -1,0 +1,12 @@
+
+ID,English Source,Kannada Translation,Accuracy Score,Fluency Score,Terminology Score,Error Category,Reviewer Comments
+1,"Please check your account balance before making the payment.","ಪಾವತಿ ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಖಾತೆಯ ಬ್ಯಾಲೆನ್ಸ್ ಪರಿಶೀಲಿಸಿ.",5,4,4,None,"Meaning preserved; terminology can be localized."
+2,"Your order has been shipped.","ನಿಮ್ಮ ಆರ್ಡರ್ ರವಾನಿಸಲಾಗಿದೆ.",5,5,4,None,"Natural and accurate translation."
+3,"Click here to reset your password.","ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಲು ಇಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ.",5,5,5,None,"Clear and accurate instruction."
+4,"Your payment could not be processed.","ನಿಮ್ಮ ಪಾವತಿಯನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",5,4,5,None,"Meaning preserved; slightly formal wording."
+5,"Please upload a valid document.","ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ ದಾಖಲೆಯನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",5,5,4,None,"Clear instruction."
+6,"Your account has been temporarily suspended.","ನಿಮ್ಮ ಖಾತೆಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ.",5,5,5,None,"Accurate terminology and meaning."
+7,"Do not share your OTP with anyone.","ನಿಮ್ಮ OTP ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.",5,5,5,None,"Accurate security instruction."
+8,"The application deadline has been extended.","ಅರ್ಜಿಯ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ವಿಸ್ತರಿಸಲಾಗಿದೆ.",5,5,5,None,"Natural Kannada translation."
+9,"Please verify your mobile number.","ದಯವಿಟ್ಟು ನಿಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",5,5,5,None,"Clear and accurate."
+10,"Your refund will be credited within five business days.","ನಿಮ್ಮ ಮರುಪಾವತಿಯ ಮೊತ್ತವನ್ನು ಐದು ಕೆಲಸದ ದಿನಗಳೊಳಗೆ ಜಮಾ ಮಾಡಲಾಗುತ್ತದೆ.",5,4,5,None,"Meaning preserved; natural financial terminology."
